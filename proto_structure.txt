@@ -1,0 +1,3418 @@
+{
+  ADVDeviceIdentity: [Function: ADVDeviceIdentity] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ADVEncryptionType: { E2EE: 0, HOSTED: 1 },
+  ADVKeyIndexList: [Function: ADVKeyIndexList] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ADVSignedDeviceIdentity: [Function: ADVSignedDeviceIdentity] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ADVSignedDeviceIdentityHMAC: [Function: ADVSignedDeviceIdentityHMAC] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ADVSignedKeyIndexList: [Function: ADVSignedKeyIndexList] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  AIQueryFanout: [Function: AIQueryFanout] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  AIRichResponseMessage: [Function: AIRichResponseMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    AIRichResponseCodeMetadata: [Function: AIRichResponseCodeMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AIRichResponseCodeBlock: [Function: AIRichResponseCodeBlock] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      AIRichResponseCodeHighlightType: {
+        AI_RICH_RESPONSE_CODE_HIGHLIGHT_DEFAULT: 0,
+        AI_RICH_RESPONSE_CODE_HIGHLIGHT_KEYWORD: 1,
+        AI_RICH_RESPONSE_CODE_HIGHLIGHT_METHOD: 2,
+        AI_RICH_RESPONSE_CODE_HIGHLIGHT_STRING: 3,
+        AI_RICH_RESPONSE_CODE_HIGHLIGHT_NUMBER: 4,
+        AI_RICH_RESPONSE_CODE_HIGHLIGHT_COMMENT: 5
+      }
+    },
+    AIRichResponseContentItemsMetadata: [Function: AIRichResponseContentItemsMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AIRichResponseContentItemMetadata: [Function: AIRichResponseContentItemMetadata] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      AIRichResponseReelItem: [Function: AIRichResponseReelItem] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      ContentType: { DEFAULT: 0, CAROUSEL: 1 }
+    },
+    AIRichResponseDynamicMetadata: [Function: AIRichResponseDynamicMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AIRichResponseDynamicMetadataType: {
+        AI_RICH_RESPONSE_DYNAMIC_METADATA_TYPE_UNKNOWN: 0,
+        AI_RICH_RESPONSE_DYNAMIC_METADATA_TYPE_IMAGE: 1,
+        AI_RICH_RESPONSE_DYNAMIC_METADATA_TYPE_GIF: 2
+      }
+    },
+    AIRichResponseGridImageMetadata: [Function: AIRichResponseGridImageMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AIRichResponseImageURL: [Function: AIRichResponseImageURL] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AIRichResponseInlineImageMetadata: [Function: AIRichResponseInlineImageMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AIRichResponseImageAlignment: {
+        AI_RICH_RESPONSE_IMAGE_LAYOUT_LEADING_ALIGNED: 0,
+        AI_RICH_RESPONSE_IMAGE_LAYOUT_TRAILING_ALIGNED: 1,
+        AI_RICH_RESPONSE_IMAGE_LAYOUT_CENTER_ALIGNED: 2
+      }
+    },
+    AIRichResponseLatexMetadata: [Function: AIRichResponseLatexMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AIRichResponseLatexExpression: [Function: AIRichResponseLatexExpression] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    AIRichResponseMapMetadata: [Function: AIRichResponseMapMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AIRichResponseMapAnnotation: [Function: AIRichResponseMapAnnotation] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    AIRichResponseMessageType: {
+      AI_RICH_RESPONSE_TYPE_UNKNOWN: 0,
+      AI_RICH_RESPONSE_TYPE_STANDARD: 1
+    },
+    AIRichResponseSubMessage: [Function: AIRichResponseSubMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AIRichResponseSubMessageType: {
+      AI_RICH_RESPONSE_UNKNOWN: 0,
+      AI_RICH_RESPONSE_GRID_IMAGE: 1,
+      AI_RICH_RESPONSE_TEXT: 2,
+      AI_RICH_RESPONSE_INLINE_IMAGE: 3,
+      AI_RICH_RESPONSE_TABLE: 4,
+      AI_RICH_RESPONSE_CODE: 5,
+      AI_RICH_RESPONSE_DYNAMIC: 6,
+      AI_RICH_RESPONSE_MAP: 7,
+      AI_RICH_RESPONSE_LATEX: 8,
+      AI_RICH_RESPONSE_CONTENT_ITEMS: 9
+    },
+    AIRichResponseTableMetadata: [Function: AIRichResponseTableMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AIRichResponseTableRow: [Function: AIRichResponseTableRow] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    AIRichResponseUnifiedResponse: [Function: AIRichResponseUnifiedResponse] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  Account: [Function: Account] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ActionLink: [Function: ActionLink] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  AutoDownloadSettings: [Function: AutoDownloadSettings] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  AvatarUserSettings: [Function: AvatarUserSettings] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BizAccountLinkInfo: [Function: BizAccountLinkInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    AccountType: { ENTERPRISE: 0 },
+    HostStorageType: { ON_PREMISE: 0, FACEBOOK: 1 }
+  },
+  BizAccountPayload: [Function: BizAccountPayload] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BizIdentityInfo: [Function: BizIdentityInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    ActualActorsType: { SELF: 0, BSP: 1 },
+    HostStorageType: { ON_PREMISE: 0, FACEBOOK: 1 },
+    VerifiedLevelValue: { UNKNOWN: 0, LOW: 1, HIGH: 2 }
+  },
+  BotAgeCollectionMetadata: [Function: BotAgeCollectionMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotAvatarMetadata: [Function: BotAvatarMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotCapabilityMetadata: [Function: BotCapabilityMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    BotCapabilityType: {
+      UNKNOWN: 0,
+      PROGRESS_INDICATOR: 1,
+      RICH_RESPONSE_HEADING: 2,
+      RICH_RESPONSE_NESTED_LIST: 3,
+      AI_MEMORY: 4,
+      RICH_RESPONSE_THREAD_SURFING: 5,
+      RICH_RESPONSE_TABLE: 6,
+      RICH_RESPONSE_CODE: 7,
+      RICH_RESPONSE_STRUCTURED_RESPONSE: 8,
+      RICH_RESPONSE_INLINE_IMAGE: 9,
+      WA_IG_1P_PLUGIN_RANKING_CONTROL: 10,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_1: 11,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_2: 12,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_3: 13,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_4: 14,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_5: 15,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_6: 16,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_7: 17,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_8: 18,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_9: 19,
+      WA_IG_1P_PLUGIN_RANKING_UPDATE_10: 20,
+      RICH_RESPONSE_SUB_HEADING: 21,
+      RICH_RESPONSE_GRID_IMAGE: 22,
+      AI_STUDIO_UGC_MEMORY: 23,
+      RICH_RESPONSE_LATEX: 24,
+      RICH_RESPONSE_MAPS: 25,
+      RICH_RESPONSE_INLINE_REELS: 26,
+      AGENTIC_PLANNING: 27,
+      ACCOUNT_LINKING: 28,
+      STREAMING_DISAGGREGATION: 29,
+      RICH_RESPONSE_GRID_IMAGE_3P: 30,
+      RICH_RESPONSE_LATEX_INLINE: 31,
+      QUERY_PLAN: 32,
+      PROACTIVE_MESSAGE: 33,
+      RICH_RESPONSE_UNIFIED_RESPONSE: 34,
+      PROMOTION_MESSAGE: 35
+    }
+  },
+  BotImagineMetadata: [Function: BotImagineMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    ImagineType: { UNKNOWN: 0, IMAGINE: 1, MEMU: 2, FLASH: 3, EDIT: 4 }
+  },
+  BotLinkedAccount: [Function: BotLinkedAccount] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    BotLinkedAccountType: { BOT_LINKED_ACCOUNT_TYPE_1P: 0 }
+  },
+  BotLinkedAccountsMetadata: [Function: BotLinkedAccountsMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotMediaMetadata: [Function: BotMediaMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    OrientationType: { CENTER: 1, LEFT: 2, RIGHT: 3 }
+  },
+  BotMemoryFact: [Function: BotMemoryFact] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotMemoryMetadata: [Function: BotMemoryMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotMemuMetadata: [Function: BotMemuMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotMetadata: [Function: BotMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotMetricsEntryPoint: {
+    FAVICON: 1,
+    CHATLIST: 2,
+    AISEARCH_NULL_STATE_PAPER_PLANE: 3,
+    AISEARCH_NULL_STATE_SUGGESTION: 4,
+    AISEARCH_TYPE_AHEAD_SUGGESTION: 5,
+    AISEARCH_TYPE_AHEAD_PAPER_PLANE: 6,
+    AISEARCH_TYPE_AHEAD_RESULT_CHATLIST: 7,
+    AISEARCH_TYPE_AHEAD_RESULT_MESSAGES: 8,
+    AIVOICE_SEARCH_BAR: 9,
+    AIVOICE_FAVICON: 10,
+    AISTUDIO: 11,
+    DEEPLINK: 12,
+    NOTIFICATION: 13,
+    PROFILE_MESSAGE_BUTTON: 14,
+    FORWARD: 15,
+    APP_SHORTCUT: 16,
+    FF_FAMILY: 17,
+    AI_TAB: 18,
+    AI_HOME: 19,
+    AI_DEEPLINK_IMMERSIVE: 20,
+    AI_DEEPLINK: 21,
+    META_AI_CHAT_SHORTCUT_AI_STUDIO: 22,
+    UGC_CHAT_SHORTCUT_AI_STUDIO: 23,
+    NEW_CHAT_AI_STUDIO: 24
+  },
+  BotMetricsMetadata: [Function: BotMetricsMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotMetricsThreadEntryPoint: {
+    AI_TAB_THREAD: 1,
+    AI_HOME_THREAD: 2,
+    AI_DEEPLINK_IMMERSIVE_THREAD: 3,
+    AI_DEEPLINK_THREAD: 4
+  },
+  BotModeSelectionMetadata: [Function: BotModeSelectionMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    BotUserSelectionMode: { UNKNOWN_MODE: 0, REASONING_MODE: 1 }
+  },
+  BotModelMetadata: [Function: BotModelMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    ModelType: { UNKNOWN_TYPE: 0, LLAMA_PROD: 1, LLAMA_PROD_PREMIUM: 2 },
+    PremiumModelStatus: { UNKNOWN_STATUS: 0, AVAILABLE: 1, QUOTA_EXCEED_LIMIT: 2 }
+  },
+  BotPluginMetadata: [Function: BotPluginMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    PluginType: { UNKNOWN_PLUGIN: 0, REELS: 1, SEARCH: 2 },
+    SearchProvider: { UNKNOWN: 0, BING: 1, GOOGLE: 2, SUPPORT: 3 }
+  },
+  BotProgressIndicatorMetadata: [Function: BotProgressIndicatorMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    BotPlanningStepMetadata: [Function: BotPlanningStepMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      BotPlanningSearchSourceMetadata: [Function: BotPlanningSearchSourceMetadata] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      BotPlanningSearchSourcesMetadata: [Function: BotPlanningSearchSourcesMetadata] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl],
+        BotPlanningSearchSourceProvider: { UNKNOWN: 0, OTHER: 1, GOOGLE: 2, BING: 3 }
+      },
+      BotPlanningStepSectionMetadata: [Function: BotPlanningStepSectionMetadata] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      BotSearchSourceProvider: { UNKNOWN_PROVIDER: 0, OTHER: 1, GOOGLE: 2, BING: 3 },
+      PlanningStepStatus: { UNKNOWN: 0, PLANNED: 1, EXECUTING: 2, FINISHED: 3 }
+    }
+  },
+  BotPromotionMessageMetadata: [Function: BotPromotionMessageMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    BotPromotionType: { UNKNOWN_TYPE: 0, C50: 1 }
+  },
+  BotPromptSuggestion: [Function: BotPromptSuggestion] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotPromptSuggestions: [Function: BotPromptSuggestions] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotQuotaMetadata: [Function: BotQuotaMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    BotFeatureQuotaMetadata: [Function: BotFeatureQuotaMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      BotFeatureType: { UNKNOWN_FEATURE: 0, REASONING_FEATURE: 1 }
+    }
+  },
+  BotReminderMetadata: [Function: BotReminderMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    ReminderAction: { NOTIFY: 1, CREATE: 2, DELETE: 3, UPDATE: 4 },
+    ReminderFrequency: { ONCE: 1, DAILY: 2, WEEKLY: 3, BIWEEKLY: 4, MONTHLY: 5 }
+  },
+  BotRenderingMetadata: [Function: BotRenderingMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Keyword: [Function: Keyword] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  BotSessionMetadata: [Function: BotSessionMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  BotSessionSource: {
+    NONE: 0,
+    NULL_STATE: 1,
+    TYPEAHEAD: 2,
+    USER_INPUT: 3,
+    EMU_FLASH: 4,
+    EMU_FLASH_FOLLOWUP: 5,
+    VOICE: 6
+  },
+  BotSourcesMetadata: [Function: BotSourcesMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    BotSourceItem: [Function: BotSourceItem] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      SourceProvider: { UNKNOWN: 0, BING: 1, GOOGLE: 2, SUPPORT: 3 }
+    }
+  },
+  BotSuggestedPromptMetadata: [Function: BotSuggestedPromptMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  CallLogRecord: [Function: CallLogRecord] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    CallResult: {
+      CONNECTED: 0,
+      REJECTED: 1,
+      CANCELLED: 2,
+      ACCEPTEDELSEWHERE: 3,
+      MISSED: 4,
+      INVALID: 5,
+      UNAVAILABLE: 6,
+      UPCOMING: 7,
+      FAILED: 8,
+      ABANDONED: 9,
+      ONGOING: 10
+    },
+    CallType: { REGULAR: 0, SCHEDULED_CALL: 1, VOICE_CHAT: 2 },
+    ParticipantInfo: [Function: ParticipantInfo] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    SilenceReason: { NONE: 0, SCHEDULED: 1, PRIVACY: 2, LIGHTWEIGHT: 3 }
+  },
+  CertChain: [Function: CertChain] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    NoiseCertificate: [Function: NoiseCertificate] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Details: [Function: Details] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    }
+  },
+  ChatLockSettings: [Function: ChatLockSettings] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ChatRowOpaqueData: [Function: ChatRowOpaqueData] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    DraftMessage: [Function: DraftMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      CtwaContextData: [Function: CtwaContextData] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl],
+        ContextInfoExternalAdReplyInfoMediaType: { NONE: 0, IMAGE: 1, VIDEO: 2 }
+      },
+      CtwaContextLinkData: [Function: CtwaContextLinkData] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    }
+  },
+  Citation: [Function: Citation] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ClientPairingProps: [Function: ClientPairingProps] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ClientPayload: [Function: ClientPayload] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    AccountType: { DEFAULT: 0, GUEST: 1 },
+    ConnectReason: {
+      PUSH: 0,
+      USER_ACTIVATED: 1,
+      SCHEDULED: 2,
+      ERROR_RECONNECT: 3,
+      NETWORK_SWITCH: 4,
+      PING_RECONNECT: 5,
+      UNKNOWN: 6
+    },
+    ConnectType: {
+      CELLULAR_UNKNOWN: 0,
+      WIFI_UNKNOWN: 1,
+      CELLULAR_EDGE: 100,
+      CELLULAR_IDEN: 101,
+      CELLULAR_UMTS: 102,
+      CELLULAR_EVDO: 103,
+      CELLULAR_GPRS: 104,
+      CELLULAR_HSDPA: 105,
+      CELLULAR_HSUPA: 106,
+      CELLULAR_HSPA: 107,
+      CELLULAR_CDMA: 108,
+      CELLULAR_1XRTT: 109,
+      CELLULAR_EHRPD: 110,
+      CELLULAR_LTE: 111,
+      CELLULAR_HSPAP: 112
+    },
+    DNSSource: [Function: DNSSource] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      DNSResolutionMethod: {
+        SYSTEM: 0,
+        GOOGLE: 1,
+        HARDCODED: 2,
+        OVERRIDE: 3,
+        FALLBACK: 4,
+        MNS: 5
+      }
+    },
+    DevicePairingRegistrationData: [Function: DevicePairingRegistrationData] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    IOSAppExtension: { SHARE_EXTENSION: 0, SERVICE_EXTENSION: 1, INTENTS_EXTENSION: 2 },
+    InteropData: [Function: InteropData] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    Product: {
+      WHATSAPP: 0,
+      MESSENGER: 1,
+      INTEROP: 2,
+      INTEROP_MSGR: 3,
+      WHATSAPP_LID: 4
+    },
+    TrafficAnonymization: { OFF: 0, STANDARD: 1 },
+    UserAgent: [Function: UserAgent] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AppVersion: [Function: AppVersion] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      DeviceType: { PHONE: 0, TABLET: 1, DESKTOP: 2, WEARABLE: 3, VR: 4 },
+      Platform: {
+        ANDROID: 0,
+        IOS: 1,
+        WINDOWS_PHONE: 2,
+        BLACKBERRY: 3,
+        BLACKBERRYX: 4,
+        S40: 5,
+        S60: 6,
+        PYTHON_CLIENT: 7,
+        TIZEN: 8,
+        ENTERPRISE: 9,
+        SMB_ANDROID: 10,
+        KAIOS: 11,
+        SMB_IOS: 12,
+        WINDOWS: 13,
+        WEB: 14,
+        PORTAL: 15,
+        GREEN_ANDROID: 16,
+        GREEN_IPHONE: 17,
+        BLUE_ANDROID: 18,
+        BLUE_IPHONE: 19,
+        FBLITE_ANDROID: 20,
+        MLITE_ANDROID: 21,
+        IGLITE_ANDROID: 22,
+        PAGE: 23,
+        MACOS: 24,
+        OCULUS_MSG: 25,
+        OCULUS_CALL: 26,
+        MILAN: 27,
+        CAPI: 28,
+        WEAROS: 29,
+        ARDEVICE: 30,
+        VRDEVICE: 31,
+        BLUE_WEB: 32,
+        IPAD: 33,
+        TEST: 34,
+        SMART_GLASSES: 35
+      },
+      ReleaseChannel: { RELEASE: 0, BETA: 1, ALPHA: 2, DEBUG: 3 }
+    },
+    WebInfo: [Function: WebInfo] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      WebSubPlatform: {
+        WEB_BROWSER: 0,
+        APP_STORE: 1,
+        WIN_STORE: 2,
+        DARWIN: 3,
+        WIN32: 4,
+        WIN_HYBRID: 5
+      },
+      WebdPayload: [Function: WebdPayload] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    }
+  },
+  CommentMetadata: [Function: CommentMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  CompanionCommitment: [Function: CompanionCommitment] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  CompanionEphemeralIdentity: [Function: CompanionEphemeralIdentity] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  Config: [Function: Config] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ContextInfo: [Function: ContextInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    AdReplyInfo: [Function: AdReplyInfo] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      MediaType: { NONE: 0, IMAGE: 1, VIDEO: 2 }
+    },
+    BusinessMessageForwardInfo: [Function: BusinessMessageForwardInfo] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    DataSharingContext: [Function: DataSharingContext] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Parameters: [Function: Parameters] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    ExternalAdReplyInfo: [Function: ExternalAdReplyInfo] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AdType: { CTWA: 0, CAWC: 1 },
+      MediaType: { NONE: 0, IMAGE: 1, VIDEO: 2 }
+    },
+    FeatureEligibilities: [Function: FeatureEligibilities] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ForwardedAIBotMessageInfo: [Function: ForwardedAIBotMessageInfo] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ForwardedNewsletterMessageInfo: [Function: ForwardedNewsletterMessageInfo] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      ContentType: { UPDATE: 1, UPDATE_CARD: 2, LINK_CARD: 3 }
+    },
+    PairedMediaType: {
+      NOT_PAIRED_MEDIA: 0,
+      SD_VIDEO_PARENT: 1,
+      HD_VIDEO_CHILD: 2,
+      SD_IMAGE_PARENT: 3,
+      HD_IMAGE_CHILD: 4,
+      MOTION_PHOTO_PARENT: 5,
+      MOTION_PHOTO_CHILD: 6
+    },
+    StatusAttributionType: { NONE: 0, RESHARED_FROM_MENTION: 1, RESHARED_FROM_POST: 2 },
+    StatusSourceType: {
+      IMAGE: 0,
+      VIDEO: 1,
+      GIF: 2,
+      AUDIO: 3,
+      TEXT: 4,
+      MUSIC_STANDALONE: 5
+    },
+    UTMInfo: [Function: UTMInfo] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  Conversation: [Function: Conversation] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    EndOfHistoryTransferType: {
+      COMPLETE_BUT_MORE_MESSAGES_REMAIN_ON_PRIMARY: 0,
+      COMPLETE_AND_NO_MORE_MESSAGE_REMAIN_ON_PRIMARY: 1,
+      COMPLETE_ON_DEMAND_SYNC_BUT_MORE_MSG_REMAIN_ON_PRIMARY: 2
+    }
+  },
+  DeviceCapabilities: [Function: DeviceCapabilities] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    ChatLockSupportLevel: { NONE: 0, MINIMAL: 1, FULL: 2 },
+    LIDMigration: [Function: LIDMigration] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  DeviceConsistencyCodeMessage: [Function: DeviceConsistencyCodeMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  DeviceListMetadata: [Function: DeviceListMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  DeviceProps: [Function: DeviceProps] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    AppVersion: [Function: AppVersion] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    HistorySyncConfig: [Function: HistorySyncConfig] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PlatformType: {
+      UNKNOWN: 0,
+      CHROME: 1,
+      FIREFOX: 2,
+      IE: 3,
+      OPERA: 4,
+      SAFARI: 5,
+      EDGE: 6,
+      DESKTOP: 7,
+      IPAD: 8,
+      ANDROID_TABLET: 9,
+      OHANA: 10,
+      ALOHA: 11,
+      CATALINA: 12,
+      TCL_TV: 13,
+      IOS_PHONE: 14,
+      IOS_CATALYST: 15,
+      ANDROID_PHONE: 16,
+      ANDROID_AMBIGUOUS: 17,
+      WEAR_OS: 18,
+      AR_WRIST: 19,
+      AR_DEVICE: 20,
+      UWP: 21,
+      VR: 22,
+      CLOUD_API: 23,
+      SMARTGLASSES: 24
+    }
+  },
+  DisappearingMode: [Function: DisappearingMode] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Initiator: {
+      CHANGED_IN_CHAT: 0,
+      INITIATED_BY_ME: 1,
+      INITIATED_BY_OTHER: 2,
+      BIZ_UPGRADE_FB_HOSTING: 3
+    },
+    Trigger: {
+      UNKNOWN: 0,
+      CHAT_SETTING: 1,
+      ACCOUNT_SETTING: 2,
+      BULK_CHANGE: 3,
+      BIZ_SUPPORTS_FB_HOSTING: 4,
+      UNKNOWN_GROUPS: 5
+    }
+  },
+  EmbeddedContent: [Function: EmbeddedContent] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  EmbeddedMessage: [Function: EmbeddedMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  EmbeddedMusic: [Function: EmbeddedMusic] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  EncryptedPairingRequest: [Function: EncryptedPairingRequest] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  EphemeralSetting: [Function: EphemeralSetting] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  EventAdditionalMetadata: [Function: EventAdditionalMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  EventResponse: [Function: EventResponse] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ExitCode: [Function: ExitCode] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ExternalBlobReference: [Function: ExternalBlobReference] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  Field: [Function: Field] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  GlobalSettings: [Function: GlobalSettings] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  GroupMention: [Function: GroupMention] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  GroupParticipant: [Function: GroupParticipant] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Rank: { REGULAR: 0, ADMIN: 1, SUPERADMIN: 2 }
+  },
+  HandshakeMessage: [Function: HandshakeMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    ClientFinish: [Function: ClientFinish] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ClientHello: [Function: ClientHello] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ServerHello: [Function: ServerHello] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  HistorySync: [Function: HistorySync] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    BotAIWaitListState: { IN_WAITLIST: 0, AI_AVAILABLE: 1 },
+    HistorySyncType: {
+      INITIAL_BOOTSTRAP: 0,
+      INITIAL_STATUS_V3: 1,
+      FULL: 2,
+      RECENT: 3,
+      PUSH_NAME: 4,
+      NON_BLOCKING_DATA: 5,
+      ON_DEMAND: 6
+    }
+  },
+  HistorySyncMsg: [Function: HistorySyncMsg] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  HydratedTemplateButton: [Function: HydratedTemplateButton] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    HydratedCallButton: [Function: HydratedCallButton] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    HydratedQuickReplyButton: [Function: HydratedQuickReplyButton] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    HydratedURLButton: [Function: HydratedURLButton] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      WebviewPresentationType: { FULL: 1, TALL: 2, COMPACT: 3 }
+    }
+  },
+  IdentityKeyPairStructure: [Function: IdentityKeyPairStructure] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  InteractiveAnnotation: [Function: InteractiveAnnotation] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    StatusLinkType: {
+      RASTERIZED_LINK_PREVIEW: 1,
+      RASTERIZED_LINK_TRUNCATED: 2,
+      RASTERIZED_LINK_FULL_URL: 3
+    }
+  },
+  KeepInChat: [Function: KeepInChat] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  KeepType: { UNKNOWN: 0, KEEP_FOR_ALL: 1, UNDO_KEEP_FOR_ALL: 2 },
+  KeyExchangeMessage: [Function: KeyExchangeMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  KeyId: [Function: KeyId] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  LIDMigrationMapping: [Function: LIDMigrationMapping] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  LIDMigrationMappingSyncMessage: [Function: LIDMigrationMappingSyncMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  LIDMigrationMappingSyncPayload: [Function: LIDMigrationMappingSyncPayload] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  LegacyMessage: [Function: LegacyMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  LimitSharing: [Function: LimitSharing] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    TriggerType: {
+      UNKNOWN: 0,
+      CHAT_SETTING: 1,
+      BIZ_SUPPORTS_FB_HOSTING: 2,
+      UNKNOWN_GROUP: 3
+    }
+  },
+  LocalizedName: [Function: LocalizedName] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  Location: [Function: Location] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  MediaData: [Function: MediaData] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  MediaNotifyMessage: [Function: MediaNotifyMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  MediaRetryNotification: [Function: MediaRetryNotification] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    ResultType: { GENERAL_ERROR: 0, SUCCESS: 1, NOT_FOUND: 2, DECRYPTION_ERROR: 3 }
+  },
+  MediaVisibility: { DEFAULT: 0, OFF: 1, ON: 2 },
+  MemberLabel: [Function: MemberLabel] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  Message: [Function: Message] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    AlbumMessage: [Function: AlbumMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AppStateFatalExceptionNotification: [Function: AppStateFatalExceptionNotification] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AppStateSyncKey: [Function: AppStateSyncKey] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AppStateSyncKeyData: [Function: AppStateSyncKeyData] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AppStateSyncKeyFingerprint: [Function: AppStateSyncKeyFingerprint] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AppStateSyncKeyId: [Function: AppStateSyncKeyId] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AppStateSyncKeyRequest: [Function: AppStateSyncKeyRequest] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AppStateSyncKeyShare: [Function: AppStateSyncKeyShare] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AudioMessage: [Function: AudioMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    BCallMessage: [Function: BCallMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      MediaType: { UNKNOWN: 0, AUDIO: 1, VIDEO: 2 }
+    },
+    BotFeedbackMessage: [Function: BotFeedbackMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      BotFeedbackKind: {
+        BOT_FEEDBACK_POSITIVE: 0,
+        BOT_FEEDBACK_NEGATIVE_GENERIC: 1,
+        BOT_FEEDBACK_NEGATIVE_HELPFUL: 2,
+        BOT_FEEDBACK_NEGATIVE_INTERESTING: 3,
+        BOT_FEEDBACK_NEGATIVE_ACCURATE: 4,
+        BOT_FEEDBACK_NEGATIVE_SAFE: 5,
+        BOT_FEEDBACK_NEGATIVE_OTHER: 6,
+        BOT_FEEDBACK_NEGATIVE_REFUSED: 7,
+        BOT_FEEDBACK_NEGATIVE_NOT_VISUALLY_APPEALING: 8,
+        BOT_FEEDBACK_NEGATIVE_NOT_RELEVANT_TO_TEXT: 9,
+        BOT_FEEDBACK_NEGATIVE_PERSONALIZED: 10,
+        BOT_FEEDBACK_NEGATIVE_CLARITY: 11,
+        BOT_FEEDBACK_NEGATIVE_DOESNT_LOOK_LIKE_THE_PERSON: 12
+      },
+      BotFeedbackKindMultipleNegative: {
+        BOT_FEEDBACK_MULTIPLE_NEGATIVE_GENERIC: 1,
+        BOT_FEEDBACK_MULTIPLE_NEGATIVE_HELPFUL: 2,
+        BOT_FEEDBACK_MULTIPLE_NEGATIVE_INTERESTING: 4,
+        BOT_FEEDBACK_MULTIPLE_NEGATIVE_ACCURATE: 8,
+        BOT_FEEDBACK_MULTIPLE_NEGATIVE_SAFE: 16,
+        BOT_FEEDBACK_MULTIPLE_NEGATIVE_OTHER: 32,
+        BOT_FEEDBACK_MULTIPLE_NEGATIVE_REFUSED: 64,
+        BOT_FEEDBACK_MULTIPLE_NEGATIVE_NOT_VISUALLY_APPEALING: 128,
+        BOT_FEEDBACK_MULTIPLE_NEGATIVE_NOT_RELEVANT_TO_TEXT: 256
+      },
+      BotFeedbackKindMultiplePositive: { BOT_FEEDBACK_MULTIPLE_POSITIVE_GENERIC: 1 },
+      ReportKind: { GENERIC: 0 }
+    },
+    ButtonsMessage: [Function: ButtonsMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Button: [Function: Button] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl],
+        ButtonText: [Function: ButtonText] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl]
+        },
+        NativeFlowInfo: [Function: NativeFlowInfo] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl]
+        },
+        Type: { UNKNOWN: 0, RESPONSE: 1, NATIVE_FLOW: 2 }
+      },
+      HeaderType: {
+        UNKNOWN: 0,
+        EMPTY: 1,
+        TEXT: 2,
+        DOCUMENT: 3,
+        IMAGE: 4,
+        VIDEO: 5,
+        LOCATION: 6
+      }
+    },
+    ButtonsResponseMessage: [Function: ButtonsResponseMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Type: { UNKNOWN: 0, DISPLAY_TEXT: 1 }
+    },
+    Call: [Function: Call] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    CallLogMessage: [Function: CallLogMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      CallOutcome: {
+        CONNECTED: 0,
+        MISSED: 1,
+        FAILED: 2,
+        REJECTED: 3,
+        ACCEPTED_ELSEWHERE: 4,
+        ONGOING: 5,
+        SILENCED_BY_DND: 6,
+        SILENCED_UNKNOWN_CALLER: 7
+      },
+      CallParticipant: [Function: CallParticipant] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      CallType: { REGULAR: 0, SCHEDULED_CALL: 1, VOICE_CHAT: 2 }
+    },
+    CancelPaymentRequestMessage: [Function: CancelPaymentRequestMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    Chat: [Function: Chat] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    CloudAPIThreadControlNotification: [Function: CloudAPIThreadControlNotification] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      CloudAPIThreadControl: { UNKNOWN: 0, CONTROL_PASSED: 1, CONTROL_TAKEN: 2 },
+      CloudAPIThreadControlNotificationContent: [Function: CloudAPIThreadControlNotificationContent] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    CommentMessage: [Function: CommentMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ContactMessage: [Function: ContactMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ContactsArrayMessage: [Function: ContactsArrayMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    DeclinePaymentRequestMessage: [Function: DeclinePaymentRequestMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    DeviceSentMessage: [Function: DeviceSentMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    DocumentMessage: [Function: DocumentMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    EncCommentMessage: [Function: EncCommentMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    EncEventResponseMessage: [Function: EncEventResponseMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    EncReactionMessage: [Function: EncReactionMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    EventMessage: [Function: EventMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    EventResponseMessage: [Function: EventResponseMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      EventResponseType: { UNKNOWN: 0, GOING: 1, NOT_GOING: 2, MAYBE: 3 }
+    },
+    ExtendedTextMessage: [Function: ExtendedTextMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      FontType: {
+        SYSTEM: 0,
+        SYSTEM_TEXT: 1,
+        FB_SCRIPT: 2,
+        SYSTEM_BOLD: 6,
+        MORNINGBREEZE_REGULAR: 7,
+        CALISTOGA_REGULAR: 8,
+        EXO2_EXTRABOLD: 9,
+        COURIERPRIME_BOLD: 10
+      },
+      InviteLinkGroupType: { DEFAULT: 0, PARENT: 1, SUB: 2, DEFAULT_SUB: 3 },
+      PreviewType: {
+        NONE: 0,
+        VIDEO: 1,
+        PLACEHOLDER: 4,
+        IMAGE: 5,
+        PAYMENT_LINKS: 6,
+        PROFILE: 7
+      }
+    },
+    FullHistorySyncOnDemandRequestMetadata: [Function: FullHistorySyncOnDemandRequestMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    FutureProofMessage: [Function: FutureProofMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    GroupInviteMessage: [Function: GroupInviteMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      GroupType: { DEFAULT: 0, PARENT: 1 }
+    },
+    HighlyStructuredMessage: [Function: HighlyStructuredMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      HSMLocalizableParameter: [Function: HSMLocalizableParameter] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl],
+        HSMCurrency: [Function: HSMCurrency] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl]
+        },
+        HSMDateTime: [Function: HSMDateTime] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl],
+          HSMDateTimeComponent: [Function: HSMDateTimeComponent] {
+            create: [Function: create],
+            encode: [Function: encode],
+            decode: [Function: decode],
+            getTypeUrl: [Function: getTypeUrl],
+            CalendarType: { GREGORIAN: 1, SOLAR_HIJRI: 2 },
+            DayOfWeekType: {
+              MONDAY: 1,
+              TUESDAY: 2,
+              WEDNESDAY: 3,
+              THURSDAY: 4,
+              FRIDAY: 5,
+              SATURDAY: 6,
+              SUNDAY: 7
+            }
+          },
+          HSMDateTimeUnixEpoch: [Function: HSMDateTimeUnixEpoch] {
+            create: [Function: create],
+            encode: [Function: encode],
+            decode: [Function: decode],
+            getTypeUrl: [Function: getTypeUrl]
+          }
+        }
+      }
+    },
+    HistorySyncNotification: [Function: HistorySyncNotification] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      HistorySyncType: {
+        INITIAL_BOOTSTRAP: 0,
+        INITIAL_STATUS_V3: 1,
+        FULL: 2,
+        RECENT: 3,
+        PUSH_NAME: 4,
+        NON_BLOCKING_DATA: 5,
+        ON_DEMAND: 6,
+        NO_HISTORY: 7
+      }
+    },
+    ImageMessage: [Function: ImageMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      ImageSourceType: {
+        USER_IMAGE: 0,
+        AI_GENERATED: 1,
+        AI_MODIFIED: 2,
+        RASTERIZED_TEXT_STATUS: 3
+      }
+    },
+    InitialSecurityNotificationSettingSync: [Function: InitialSecurityNotificationSettingSync] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    InteractiveMessage: [Function: InteractiveMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Body: [Function: Body] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      CarouselMessage: [Function: CarouselMessage] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      CollectionMessage: [Function: CollectionMessage] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      Footer: [Function: Footer] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      Header: [Function: Header] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      NativeFlowMessage: [Function: NativeFlowMessage] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl],
+        NativeFlowButton: [Function: NativeFlowButton] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl]
+        }
+      },
+      ShopMessage: [Function: ShopMessage] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl],
+        Surface: { UNKNOWN_SURFACE: 0, FB: 1, IG: 2, WA: 3 }
+      }
+    },
+    InteractiveResponseMessage: [Function: InteractiveResponseMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Body: [Function: Body] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl],
+        Format: { DEFAULT: 0, EXTENSIONS_1: 1 }
+      },
+      NativeFlowResponseMessage: [Function: NativeFlowResponseMessage] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    InvoiceMessage: [Function: InvoiceMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AttachmentType: { IMAGE: 0, PDF: 1 }
+    },
+    KeepInChatMessage: [Function: KeepInChatMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    LinkPreviewMetadata: [Function: LinkPreviewMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ListMessage: [Function: ListMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      ListType: { UNKNOWN: 0, SINGLE_SELECT: 1, PRODUCT_LIST: 2 },
+      Product: [Function: Product] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      ProductListHeaderImage: [Function: ProductListHeaderImage] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      ProductListInfo: [Function: ProductListInfo] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      ProductSection: [Function: ProductSection] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      Row: [Function: Row] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      Section: [Function: Section] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    ListResponseMessage: [Function: ListResponseMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      ListType: { UNKNOWN: 0, SINGLE_SELECT: 1 },
+      SingleSelectReply: [Function: SingleSelectReply] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    LiveLocationMessage: [Function: LiveLocationMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    LocationMessage: [Function: LocationMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    MMSThumbnailMetadata: [Function: MMSThumbnailMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    MessageHistoryBundle: [Function: MessageHistoryBundle] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    MessageHistoryMetadata: [Function: MessageHistoryMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    MessageHistoryNotice: [Function: MessageHistoryNotice] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    NewsletterAdminInviteMessage: [Function: NewsletterAdminInviteMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    OrderMessage: [Function: OrderMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      OrderStatus: { INQUIRY: 1, ACCEPTED: 2, DECLINED: 3 },
+      OrderSurface: { CATALOG: 1 }
+    },
+    PaymentInviteMessage: [Function: PaymentInviteMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      ServiceType: { UNKNOWN: 0, FBPAY: 1, NOVI: 2, UPI: 3 }
+    },
+    PaymentLinkMetadata: [Function: PaymentLinkMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      PaymentLinkButton: [Function: PaymentLinkButton] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      PaymentLinkHeader: [Function: PaymentLinkHeader] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl],
+        PaymentLinkHeaderType: { LINK_PREVIEW: 0, ORDER: 1 }
+      }
+    },
+    PeerDataOperationRequestMessage: [Function: PeerDataOperationRequestMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      FullHistorySyncOnDemandRequest: [Function: FullHistorySyncOnDemandRequest] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      HistorySyncOnDemandRequest: [Function: HistorySyncOnDemandRequest] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      PlaceholderMessageResendRequest: [Function: PlaceholderMessageResendRequest] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      RequestStickerReupload: [Function: RequestStickerReupload] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      RequestUrlPreview: [Function: RequestUrlPreview] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      SyncDCollectionFatalRecoveryRequest: [Function: SyncDCollectionFatalRecoveryRequest] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    PeerDataOperationRequestResponseMessage: [Function: PeerDataOperationRequestResponseMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      PeerDataOperationResult: [Function: PeerDataOperationResult] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl],
+        CompanionMetaNonceFetchResponse: [Function: CompanionMetaNonceFetchResponse] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl]
+        },
+        FullHistorySyncOnDemandRequestResponse: [Function: FullHistorySyncOnDemandRequestResponse] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl]
+        },
+        FullHistorySyncOnDemandResponseCode: {
+          REQUEST_SUCCESS: 0,
+          REQUEST_TIME_EXPIRED: 1,
+          DECLINED_SHARING_HISTORY: 2,
+          GENERIC_ERROR: 3,
+          ERROR_REQUEST_ON_NON_SMB_PRIMARY: 4,
+          ERROR_HOSTED_DEVICE_NOT_CONNECTED: 5,
+          ERROR_HOSTED_DEVICE_LOGIN_TIME_NOT_SET: 6
+        },
+        LinkPreviewResponse: [Function: LinkPreviewResponse] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl],
+          LinkPreviewHighQualityThumbnail: [Function: LinkPreviewHighQualityThumbnail] {
+            create: [Function: create],
+            encode: [Function: encode],
+            decode: [Function: decode],
+            getTypeUrl: [Function: getTypeUrl]
+          }
+        },
+        PlaceholderMessageResendResponse: [Function: PlaceholderMessageResendResponse] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl]
+        },
+        SyncDSnapshotFatalRecoveryResponse: [Function: SyncDSnapshotFatalRecoveryResponse] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl]
+        },
+        WaffleNonceFetchResponse: [Function: WaffleNonceFetchResponse] {
+          create: [Function: create],
+          encode: [Function: encode],
+          decode: [Function: decode],
+          getTypeUrl: [Function: getTypeUrl]
+        }
+      }
+    },
+    PeerDataOperationRequestType: {
+      UPLOAD_STICKER: 0,
+      SEND_RECENT_STICKER_BOOTSTRAP: 1,
+      GENERATE_LINK_PREVIEW: 2,
+      HISTORY_SYNC_ON_DEMAND: 3,
+      PLACEHOLDER_MESSAGE_RESEND: 4,
+      WAFFLE_LINKING_NONCE_FETCH: 5,
+      FULL_HISTORY_SYNC_ON_DEMAND: 6,
+      COMPANION_META_NONCE_FETCH: 7,
+      COMPANION_SYNCD_SNAPSHOT_FATAL_RECOVERY: 8
+    },
+    PinInChatMessage: [Function: PinInChatMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Type: { UNKNOWN_TYPE: 0, PIN_FOR_ALL: 1, UNPIN_FOR_ALL: 2 }
+    },
+    PlaceholderMessage: [Function: PlaceholderMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      PlaceholderType: { MASK_LINKED_DEVICES: 0 }
+    },
+    PollContentType: { UNKNOWN: 0, TEXT: 1, IMAGE: 2 },
+    PollCreationMessage: [Function: PollCreationMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Option: [Function: Option] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      PollType: { POLL: 0, QUIZ: 1 }
+    },
+    PollEncValue: [Function: PollEncValue] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PollResultSnapshotMessage: [Function: PollResultSnapshotMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      PollVote: [Function: PollVote] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    PollUpdateMessage: [Function: PollUpdateMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PollUpdateMessageMetadata: [Function: PollUpdateMessageMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PollVoteMessage: [Function: PollVoteMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ProductMessage: [Function: ProductMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      CatalogSnapshot: [Function: CatalogSnapshot] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      ProductSnapshot: [Function: ProductSnapshot] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    ProtocolMessage: [Function: ProtocolMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Type: {
+        REVOKE: 0,
+        EPHEMERAL_SETTING: 3,
+        EPHEMERAL_SYNC_RESPONSE: 4,
+        HISTORY_SYNC_NOTIFICATION: 5,
+        APP_STATE_SYNC_KEY_SHARE: 6,
+        APP_STATE_SYNC_KEY_REQUEST: 7,
+        MSG_FANOUT_BACKFILL_REQUEST: 8,
+        INITIAL_SECURITY_NOTIFICATION_SETTING_SYNC: 9,
+        APP_STATE_FATAL_EXCEPTION_NOTIFICATION: 10,
+        SHARE_PHONE_NUMBER: 11,
+        MESSAGE_EDIT: 14,
+        PEER_DATA_OPERATION_REQUEST_MESSAGE: 16,
+        PEER_DATA_OPERATION_REQUEST_RESPONSE_MESSAGE: 17,
+        REQUEST_WELCOME_MESSAGE: 18,
+        BOT_FEEDBACK_MESSAGE: 19,
+        MEDIA_NOTIFY_MESSAGE: 20,
+        CLOUD_API_THREAD_CONTROL_NOTIFICATION: 21,
+        LID_MIGRATION_MAPPING_SYNC: 22,
+        REMINDER_MESSAGE: 23,
+        BOT_MEMU_ONBOARDING_MESSAGE: 24,
+        STATUS_MENTION_MESSAGE: 25,
+        STOP_GENERATION_MESSAGE: 26,
+        LIMIT_SHARING: 27,
+        AI_PSI_METADATA: 28,
+        AI_QUERY_FANOUT: 29,
+        GROUP_MEMBER_LABEL_CHANGE: 30
+      }
+    },
+    ReactionMessage: [Function: ReactionMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    RequestPaymentMessage: [Function: RequestPaymentMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    RequestPhoneNumberMessage: [Function: RequestPhoneNumberMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    RequestWelcomeMessageMetadata: [Function: RequestWelcomeMessageMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      LocalChatState: { EMPTY: 0, NON_EMPTY: 1 }
+    },
+    ScheduledCallCreationMessage: [Function: ScheduledCallCreationMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      CallType: { UNKNOWN: 0, VOICE: 1, VIDEO: 2 }
+    },
+    ScheduledCallEditMessage: [Function: ScheduledCallEditMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      EditType: { UNKNOWN: 0, CANCEL: 1 }
+    },
+    SecretEncryptedMessage: [Function: SecretEncryptedMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      SecretEncType: { UNKNOWN: 0, EVENT_EDIT: 1, MESSAGE_EDIT: 2 }
+    },
+    SendPaymentMessage: [Function: SendPaymentMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    SenderKeyDistributionMessage: [Function: SenderKeyDistributionMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    StatusNotificationMessage: [Function: StatusNotificationMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      StatusNotificationType: { UNKNOWN: 0, STATUS_ADD_YOURS: 1, STATUS_RESHARE: 2 }
+    },
+    StickerMessage: [Function: StickerMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    StickerPackMessage: [Function: StickerPackMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Sticker: [Function: Sticker] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      StickerPackOrigin: { FIRST_PARTY: 0, THIRD_PARTY: 1, USER_CREATED: 2 }
+    },
+    StickerSyncRMRMessage: [Function: StickerSyncRMRMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    TemplateButtonReplyMessage: [Function: TemplateButtonReplyMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    TemplateMessage: [Function: TemplateMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      FourRowTemplate: [Function: FourRowTemplate] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      HydratedFourRowTemplate: [Function: HydratedFourRowTemplate] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    URLMetadata: [Function: URLMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    VideoMessage: [Function: VideoMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Attribution: { NONE: 0, GIPHY: 1, TENOR: 2 }
+    }
+  },
+  MessageAddOn: [Function: MessageAddOn] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    MessageAddOnType: {
+      UNDEFINED: 0,
+      REACTION: 1,
+      EVENT_RESPONSE: 2,
+      POLL_UPDATE: 3,
+      PIN_IN_CHAT: 4
+    }
+  },
+  MessageAddOnContextInfo: [Function: MessageAddOnContextInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  MessageAssociation: [Function: MessageAssociation] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    AssociationType: {
+      UNKNOWN: 0,
+      MEDIA_ALBUM: 1,
+      BOT_PLUGIN: 2,
+      EVENT_COVER_IMAGE: 3,
+      STATUS_POLL: 4,
+      HD_VIDEO_DUAL_UPLOAD: 5,
+      STATUS_EXTERNAL_RESHARE: 6,
+      MEDIA_POLL: 7,
+      STATUS_ADD_YOURS: 8,
+      STATUS_NOTIFICATION: 9,
+      HD_IMAGE_DUAL_UPLOAD: 10,
+      STICKER_ANNOTATION: 11,
+      MOTION_PHOTO: 12,
+      STATUS_LINK_ACTION: 13,
+      VIEW_ALL_REPLIES: 14
+    }
+  },
+  MessageContextInfo: [Function: MessageContextInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    MessageAddonExpiryType: { STATIC: 1, DEPENDENT_ON_PARENT: 2 }
+  },
+  MessageKey: [Function: MessageKey] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  MessageSecretMessage: [Function: MessageSecretMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  Money: [Function: Money] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  MsgOpaqueData: [Function: MsgOpaqueData] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    EventLocation: [Function: EventLocation] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PollContentType: { UNKNOWN: 0, TEXT: 1, IMAGE: 2 },
+    PollOption: [Function: PollOption] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PollVoteSnapshot: [Function: PollVoteSnapshot] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PollVotesSnapshot: [Function: PollVotesSnapshot] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  MsgRowOpaqueData: [Function: MsgRowOpaqueData] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  NoiseCertificate: [Function: NoiseCertificate] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Details: [Function: Details] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  NotificationMessageInfo: [Function: NotificationMessageInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  NotificationSettings: [Function: NotificationSettings] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PairingRequest: [Function: PairingRequest] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PastParticipant: [Function: PastParticipant] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    LeaveReason: { LEFT: 0, REMOVED: 1 }
+  },
+  PastParticipants: [Function: PastParticipants] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PatchDebugData: [Function: PatchDebugData] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Platform: {
+      ANDROID: 0,
+      SMBA: 1,
+      IPHONE: 2,
+      SMBI: 3,
+      WEB: 4,
+      UWP: 5,
+      DARWIN: 6,
+      IPAD: 7,
+      WEAROS: 8
+    }
+  },
+  PaymentBackground: [Function: PaymentBackground] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    MediaData: [Function: MediaData] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    Type: { UNKNOWN: 0, DEFAULT: 1 }
+  },
+  PaymentInfo: [Function: PaymentInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Currency: { UNKNOWN_CURRENCY: 0, INR: 1 },
+    Status: {
+      UNKNOWN_STATUS: 0,
+      PROCESSING: 1,
+      SENT: 2,
+      NEED_TO_ACCEPT: 3,
+      COMPLETE: 4,
+      COULD_NOT_COMPLETE: 5,
+      REFUNDED: 6,
+      EXPIRED: 7,
+      REJECTED: 8,
+      CANCELLED: 9,
+      WAITING_FOR_PAYER: 10,
+      WAITING: 11
+    },
+    TxnStatus: {
+      UNKNOWN: 0,
+      PENDING_SETUP: 1,
+      PENDING_RECEIVER_SETUP: 2,
+      INIT: 3,
+      SUCCESS: 4,
+      COMPLETED: 5,
+      FAILED: 6,
+      FAILED_RISK: 7,
+      FAILED_PROCESSING: 8,
+      FAILED_RECEIVER_PROCESSING: 9,
+      FAILED_DA: 10,
+      FAILED_DA_FINAL: 11,
+      REFUNDED_TXN: 12,
+      REFUND_FAILED: 13,
+      REFUND_FAILED_PROCESSING: 14,
+      REFUND_FAILED_DA: 15,
+      EXPIRED_TXN: 16,
+      AUTH_CANCELED: 17,
+      AUTH_CANCEL_FAILED_PROCESSING: 18,
+      AUTH_CANCEL_FAILED: 19,
+      COLLECT_INIT: 20,
+      COLLECT_SUCCESS: 21,
+      COLLECT_FAILED: 22,
+      COLLECT_FAILED_RISK: 23,
+      COLLECT_REJECTED: 24,
+      COLLECT_EXPIRED: 25,
+      COLLECT_CANCELED: 26,
+      COLLECT_CANCELLING: 27,
+      IN_REVIEW: 28,
+      REVERSAL_SUCCESS: 29,
+      REVERSAL_PENDING: 30,
+      REFUND_PENDING: 31
+    }
+  },
+  PhoneNumberToLIDMapping: [Function: PhoneNumberToLIDMapping] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PhotoChange: [Function: PhotoChange] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PinInChat: [Function: PinInChat] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Type: { UNKNOWN_TYPE: 0, PIN_FOR_ALL: 1, UNPIN_FOR_ALL: 2 }
+  },
+  Point: [Function: Point] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PollAdditionalMetadata: [Function: PollAdditionalMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PollEncValue: [Function: PollEncValue] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PollUpdate: [Function: PollUpdate] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PreKeyRecordStructure: [Function: PreKeyRecordStructure] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PreKeySignalMessage: [Function: PreKeySignalMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PremiumMessageInfo: [Function: PremiumMessageInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PrimaryEphemeralIdentity: [Function: PrimaryEphemeralIdentity] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  PrivacySystemMessage: { E2EE_MSG: 1, NE2EE_SELF: 2, NE2EE_OTHER: 3 },
+  ProcessedVideo: [Function: ProcessedVideo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    VideoQuality: { UNDEFINED: 0, LOW: 1, MID: 2, HIGH: 3 }
+  },
+  ProloguePayload: [Function: ProloguePayload] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  Pushname: [Function: Pushname] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  Reaction: [Function: Reaction] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  RecentEmojiWeight: [Function: RecentEmojiWeight] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  RecordStructure: [Function: RecordStructure] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  Reportable: [Function: Reportable] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  ReportingTokenInfo: [Function: ReportingTokenInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SenderKeyDistributionMessage: [Function: SenderKeyDistributionMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SenderKeyMessage: [Function: SenderKeyMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SenderKeyRecordStructure: [Function: SenderKeyRecordStructure] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SenderKeyStateStructure: [Function: SenderKeyStateStructure] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    SenderChainKey: [Function: SenderChainKey] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    SenderMessageKey: [Function: SenderMessageKey] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    SenderSigningKey: [Function: SenderSigningKey] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  ServerErrorReceipt: [Function: ServerErrorReceipt] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SessionStructure: [Function: SessionStructure] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Chain: [Function: Chain] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      ChainKey: [Function: ChainKey] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      },
+      MessageKey: [Function: MessageKey] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    PendingKeyExchange: [Function: PendingKeyExchange] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PendingPreKey: [Function: PendingPreKey] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  SignalMessage: [Function: SignalMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SignedPreKeyRecordStructure: [Function: SignedPreKeyRecordStructure] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  StatusMentionMessage: [Function: StatusMentionMessage] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  StatusPSA: [Function: StatusPSA] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  StickerMetadata: [Function: StickerMetadata] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SyncActionData: [Function: SyncActionData] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SyncActionValue: [Function: SyncActionValue] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    AgentAction: [Function: AgentAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    AndroidUnsupportedActions: [Function: AndroidUnsupportedActions] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ArchiveChatAction: [Function: ArchiveChatAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    BotWelcomeRequestAction: [Function: BotWelcomeRequestAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    CallLogAction: [Function: CallLogAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ChatAssignmentAction: [Function: ChatAssignmentAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ChatAssignmentOpenedStatusAction: [Function: ChatAssignmentOpenedStatusAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ClearChatAction: [Function: ClearChatAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ContactAction: [Function: ContactAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    CtwaPerCustomerDataSharingAction: [Function: CtwaPerCustomerDataSharingAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    CustomPaymentMethod: [Function: CustomPaymentMethod] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    CustomPaymentMethodMetadata: [Function: CustomPaymentMethodMetadata] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    CustomPaymentMethodsAction: [Function: CustomPaymentMethodsAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    DeleteChatAction: [Function: DeleteChatAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    DeleteIndividualCallLogAction: [Function: DeleteIndividualCallLogAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    DeleteMessageForMeAction: [Function: DeleteMessageForMeAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    ExternalWebBetaAction: [Function: ExternalWebBetaAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    FavoritesAction: [Function: FavoritesAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Favorite: [Function: Favorite] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    },
+    KeyExpiration: [Function: KeyExpiration] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    LabelAssociationAction: [Function: LabelAssociationAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    LabelEditAction: [Function: LabelEditAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      ListType: {
+        NONE: 0,
+        UNREAD: 1,
+        GROUPS: 2,
+        FAVORITES: 3,
+        PREDEFINED: 4,
+        CUSTOM: 5,
+        COMMUNITY: 6,
+        SERVER_ASSIGNED: 7
+      }
+    },
+    LabelReorderingAction: [Function: LabelReorderingAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    LidContactAction: [Function: LidContactAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    LocaleSetting: [Function: LocaleSetting] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    LockChatAction: [Function: LockChatAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    MarkChatAsReadAction: [Function: MarkChatAsReadAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    MarketingMessageAction: [Function: MarketingMessageAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      MarketingMessagePrototypeType: { PERSONALIZED: 0 }
+    },
+    MarketingMessageBroadcastAction: [Function: MarketingMessageBroadcastAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    MerchantPaymentPartnerAction: [Function: MerchantPaymentPartnerAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Status: { ACTIVE: 0, INACTIVE: 1 }
+    },
+    MuteAction: [Function: MuteAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    NoteEditAction: [Function: NoteEditAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      NoteType: { UNSTRUCTURED: 1, STRUCTURED: 2 }
+    },
+    NotificationActivitySettingAction: [Function: NotificationActivitySettingAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      NotificationActivitySetting: {
+        DEFAULT_ALL_MESSAGES: 0,
+        ALL_MESSAGES: 1,
+        HIGHLIGHTS: 2,
+        DEFAULT_HIGHLIGHTS: 3
+      }
+    },
+    NuxAction: [Function: NuxAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PaymentInfoAction: [Function: PaymentInfoAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PaymentTosAction: [Function: PaymentTosAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      PaymentNotice: { BR_PAY_PRIVACY_POLICY: 0 }
+    },
+    PinAction: [Function: PinAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PnForLidChatAction: [Function: PnForLidChatAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PrimaryFeature: [Function: PrimaryFeature] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PrimaryVersionAction: [Function: PrimaryVersionAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PrivacySettingDisableLinkPreviewsAction: [Function: PrivacySettingDisableLinkPreviewsAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PrivacySettingRelayAllCalls: [Function: PrivacySettingRelayAllCalls] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    PushNameSetting: [Function: PushNameSetting] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    QuickReplyAction: [Function: QuickReplyAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    RecentEmojiWeightsAction: [Function: RecentEmojiWeightsAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    RemoveRecentStickerAction: [Function: RemoveRecentStickerAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    SecurityNotificationSetting: [Function: SecurityNotificationSetting] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    StarAction: [Function: StarAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    StatusPrivacyAction: [Function: StatusPrivacyAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      StatusDistributionMode: { ALLOW_LIST: 0, DENY_LIST: 1, CONTACTS: 2 }
+    },
+    StickerAction: [Function: StickerAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    SubscriptionAction: [Function: SubscriptionAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    SyncActionMessage: [Function: SyncActionMessage] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    SyncActionMessageRange: [Function: SyncActionMessageRange] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    TimeFormatAction: [Function: TimeFormatAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    UnarchiveChatsSetting: [Function: UnarchiveChatsSetting] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    UserStatusMuteAction: [Function: UserStatusMuteAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    UsernameChatStartModeAction: [Function: UsernameChatStartModeAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      ChatStartMode: { LID: 1, PN: 2 }
+    },
+    WaffleAccountLinkStateAction: [Function: WaffleAccountLinkStateAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      AccountLinkState: { ACTIVE: 0 }
+    },
+    WamoUserIdentifierAction: [Function: WamoUserIdentifierAction] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  SyncdIndex: [Function: SyncdIndex] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SyncdMutation: [Function: SyncdMutation] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    SyncdOperation: { SET: 0, REMOVE: 1 }
+  },
+  SyncdMutations: [Function: SyncdMutations] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SyncdPatch: [Function: SyncdPatch] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SyncdRecord: [Function: SyncdRecord] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SyncdSnapshot: [Function: SyncdSnapshot] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SyncdValue: [Function: SyncdValue] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  SyncdVersion: [Function: SyncdVersion] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  TapLinkAction: [Function: TapLinkAction] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  TemplateButton: [Function: TemplateButton] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    CallButton: [Function: CallButton] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    QuickReplyButton: [Function: QuickReplyButton] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    },
+    URLButton: [Function: URLButton] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  UrlTrackingMap: [Function: UrlTrackingMap] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    UrlTrackingMapElement: [Function: UrlTrackingMapElement] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  UserPassword: [Function: UserPassword] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Encoding: { UTF8: 0, UTF8_BROKEN: 1 },
+    Transformer: { NONE: 0, PBKDF2_HMAC_SHA512: 1, PBKDF2_HMAC_SHA384: 2 },
+    TransformerArg: [Function: TransformerArg] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl],
+      Value: [Function: Value] {
+        create: [Function: create],
+        encode: [Function: encode],
+        decode: [Function: decode],
+        getTypeUrl: [Function: getTypeUrl]
+      }
+    }
+  },
+  UserReceipt: [Function: UserReceipt] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  VerifiedNameCertificate: [Function: VerifiedNameCertificate] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Details: [Function: Details] {
+      create: [Function: create],
+      encode: [Function: encode],
+      decode: [Function: decode],
+      getTypeUrl: [Function: getTypeUrl]
+    }
+  },
+  WallpaperSettings: [Function: WallpaperSettings] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  },
+  WebFeatures: [Function: WebFeatures] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    Flag: { NOT_STARTED: 0, FORCE_UPGRADE: 1, DEVELOPMENT: 2, PRODUCTION: 3 }
+  },
+  WebMessageInfo: [Function: WebMessageInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl],
+    BizPrivacyStatus: { E2EE: 0, FB: 2, BSP: 1, BSP_AND_FB: 3 },
+    Status: {
+      ERROR: 0,
+      PENDING: 1,
+      SERVER_ACK: 2,
+      DELIVERY_ACK: 3,
+      READ: 4,
+      PLAYED: 5
+    },
+    StubType: {
+      UNKNOWN: 0,
+      REVOKE: 1,
+      CIPHERTEXT: 2,
+      FUTUREPROOF: 3,
+      NON_VERIFIED_TRANSITION: 4,
+      UNVERIFIED_TRANSITION: 5,
+      VERIFIED_TRANSITION: 6,
+      VERIFIED_LOW_UNKNOWN: 7,
+      VERIFIED_HIGH: 8,
+      VERIFIED_INITIAL_UNKNOWN: 9,
+      VERIFIED_INITIAL_LOW: 10,
+      VERIFIED_INITIAL_HIGH: 11,
+      VERIFIED_TRANSITION_ANY_TO_NONE: 12,
+      VERIFIED_TRANSITION_ANY_TO_HIGH: 13,
+      VERIFIED_TRANSITION_HIGH_TO_LOW: 14,
+      VERIFIED_TRANSITION_HIGH_TO_UNKNOWN: 15,
+      VERIFIED_TRANSITION_UNKNOWN_TO_LOW: 16,
+      VERIFIED_TRANSITION_LOW_TO_UNKNOWN: 17,
+      VERIFIED_TRANSITION_NONE_TO_LOW: 18,
+      VERIFIED_TRANSITION_NONE_TO_UNKNOWN: 19,
+      GROUP_CREATE: 20,
+      GROUP_CHANGE_SUBJECT: 21,
+      GROUP_CHANGE_ICON: 22,
+      GROUP_CHANGE_INVITE_LINK: 23,
+      GROUP_CHANGE_DESCRIPTION: 24,
+      GROUP_CHANGE_RESTRICT: 25,
+      GROUP_CHANGE_ANNOUNCE: 26,
+      GROUP_PARTICIPANT_ADD: 27,
+      GROUP_PARTICIPANT_REMOVE: 28,
+      GROUP_PARTICIPANT_PROMOTE: 29,
+      GROUP_PARTICIPANT_DEMOTE: 30,
+      GROUP_PARTICIPANT_INVITE: 31,
+      GROUP_PARTICIPANT_LEAVE: 32,
+      GROUP_PARTICIPANT_CHANGE_NUMBER: 33,
+      BROADCAST_CREATE: 34,
+      BROADCAST_ADD: 35,
+      BROADCAST_REMOVE: 36,
+      GENERIC_NOTIFICATION: 37,
+      E2E_IDENTITY_CHANGED: 38,
+      E2E_ENCRYPTED: 39,
+      CALL_MISSED_VOICE: 40,
+      CALL_MISSED_VIDEO: 41,
+      INDIVIDUAL_CHANGE_NUMBER: 42,
+      GROUP_DELETE: 43,
+      GROUP_ANNOUNCE_MODE_MESSAGE_BOUNCE: 44,
+      CALL_MISSED_GROUP_VOICE: 45,
+      CALL_MISSED_GROUP_VIDEO: 46,
+      PAYMENT_CIPHERTEXT: 47,
+      PAYMENT_FUTUREPROOF: 48,
+      PAYMENT_TRANSACTION_STATUS_UPDATE_FAILED: 49,
+      PAYMENT_TRANSACTION_STATUS_UPDATE_REFUNDED: 50,
+      PAYMENT_TRANSACTION_STATUS_UPDATE_REFUND_FAILED: 51,
+      PAYMENT_TRANSACTION_STATUS_RECEIVER_PENDING_SETUP: 52,
+      PAYMENT_TRANSACTION_STATUS_RECEIVER_SUCCESS_AFTER_HICCUP: 53,
+      PAYMENT_ACTION_ACCOUNT_SETUP_REMINDER: 54,
+      PAYMENT_ACTION_SEND_PAYMENT_REMINDER: 55,
+      PAYMENT_ACTION_SEND_PAYMENT_INVITATION: 56,
+      PAYMENT_ACTION_REQUEST_DECLINED: 57,
+      PAYMENT_ACTION_REQUEST_EXPIRED: 58,
+      PAYMENT_ACTION_REQUEST_CANCELLED: 59,
+      BIZ_VERIFIED_TRANSITION_TOP_TO_BOTTOM: 60,
+      BIZ_VERIFIED_TRANSITION_BOTTOM_TO_TOP: 61,
+      BIZ_INTRO_TOP: 62,
+      BIZ_INTRO_BOTTOM: 63,
+      BIZ_NAME_CHANGE: 64,
+      BIZ_MOVE_TO_CONSUMER_APP: 65,
+      BIZ_TWO_TIER_MIGRATION_TOP: 66,
+      BIZ_TWO_TIER_MIGRATION_BOTTOM: 67,
+      OVERSIZED: 68,
+      GROUP_CHANGE_NO_FREQUENTLY_FORWARDED: 69,
+      GROUP_V4_ADD_INVITE_SENT: 70,
+      GROUP_PARTICIPANT_ADD_REQUEST_JOIN: 71,
+      CHANGE_EPHEMERAL_SETTING: 72,
+      E2E_DEVICE_CHANGED: 73,
+      VIEWED_ONCE: 74,
+      E2E_ENCRYPTED_NOW: 75,
+      BLUE_MSG_BSP_FB_TO_BSP_PREMISE: 76,
+      BLUE_MSG_BSP_FB_TO_SELF_FB: 77,
+      BLUE_MSG_BSP_FB_TO_SELF_PREMISE: 78,
+      BLUE_MSG_BSP_FB_UNVERIFIED: 79,
+      BLUE_MSG_BSP_FB_UNVERIFIED_TO_SELF_PREMISE_VERIFIED: 80,
+      BLUE_MSG_BSP_FB_VERIFIED: 81,
+      BLUE_MSG_BSP_FB_VERIFIED_TO_SELF_PREMISE_UNVERIFIED: 82,
+      BLUE_MSG_BSP_PREMISE_TO_SELF_PREMISE: 83,
+      BLUE_MSG_BSP_PREMISE_UNVERIFIED: 84,
+      BLUE_MSG_BSP_PREMISE_UNVERIFIED_TO_SELF_PREMISE_VERIFIED: 85,
+      BLUE_MSG_BSP_PREMISE_VERIFIED: 86,
+      BLUE_MSG_BSP_PREMISE_VERIFIED_TO_SELF_PREMISE_UNVERIFIED: 87,
+      BLUE_MSG_CONSUMER_TO_BSP_FB_UNVERIFIED: 88,
+      BLUE_MSG_CONSUMER_TO_BSP_PREMISE_UNVERIFIED: 89,
+      BLUE_MSG_CONSUMER_TO_SELF_FB_UNVERIFIED: 90,
+      BLUE_MSG_CONSUMER_TO_SELF_PREMISE_UNVERIFIED: 91,
+      BLUE_MSG_SELF_FB_TO_BSP_PREMISE: 92,
+      BLUE_MSG_SELF_FB_TO_SELF_PREMISE: 93,
+      BLUE_MSG_SELF_FB_UNVERIFIED: 94,
+      BLUE_MSG_SELF_FB_UNVERIFIED_TO_SELF_PREMISE_VERIFIED: 95,
+      BLUE_MSG_SELF_FB_VERIFIED: 96,
+      BLUE_MSG_SELF_FB_VERIFIED_TO_SELF_PREMISE_UNVERIFIED: 97,
+      BLUE_MSG_SELF_PREMISE_TO_BSP_PREMISE: 98,
+      BLUE_MSG_SELF_PREMISE_UNVERIFIED: 99,
+      BLUE_MSG_SELF_PREMISE_VERIFIED: 100,
+      BLUE_MSG_TO_BSP_FB: 101,
+      BLUE_MSG_TO_CONSUMER: 102,
+      BLUE_MSG_TO_SELF_FB: 103,
+      BLUE_MSG_UNVERIFIED_TO_BSP_FB_VERIFIED: 104,
+      BLUE_MSG_UNVERIFIED_TO_BSP_PREMISE_VERIFIED: 105,
+      BLUE_MSG_UNVERIFIED_TO_SELF_FB_VERIFIED: 106,
+      BLUE_MSG_UNVERIFIED_TO_VERIFIED: 107,
+      BLUE_MSG_VERIFIED_TO_BSP_FB_UNVERIFIED: 108,
+      BLUE_MSG_VERIFIED_TO_BSP_PREMISE_UNVERIFIED: 109,
+      BLUE_MSG_VERIFIED_TO_SELF_FB_UNVERIFIED: 110,
+      BLUE_MSG_VERIFIED_TO_UNVERIFIED: 111,
+      BLUE_MSG_BSP_FB_UNVERIFIED_TO_BSP_PREMISE_VERIFIED: 112,
+      BLUE_MSG_BSP_FB_UNVERIFIED_TO_SELF_FB_VERIFIED: 113,
+      BLUE_MSG_BSP_FB_VERIFIED_TO_BSP_PREMISE_UNVERIFIED: 114,
+      BLUE_MSG_BSP_FB_VERIFIED_TO_SELF_FB_UNVERIFIED: 115,
+      BLUE_MSG_SELF_FB_UNVERIFIED_TO_BSP_PREMISE_VERIFIED: 116,
+      BLUE_MSG_SELF_FB_VERIFIED_TO_BSP_PREMISE_UNVERIFIED: 117,
+      E2E_IDENTITY_UNAVAILABLE: 118,
+      GROUP_CREATING: 119,
+      GROUP_CREATE_FAILED: 120,
+      GROUP_BOUNCED: 121,
+      BLOCK_CONTACT: 122,
+      EPHEMERAL_SETTING_NOT_APPLIED: 123,
+      SYNC_FAILED: 124,
+      SYNCING: 125,
+      BIZ_PRIVACY_MODE_INIT_FB: 126,
+      BIZ_PRIVACY_MODE_INIT_BSP: 127,
+      BIZ_PRIVACY_MODE_TO_FB: 128,
+      BIZ_PRIVACY_MODE_TO_BSP: 129,
+      DISAPPEARING_MODE: 130,
+      E2E_DEVICE_FETCH_FAILED: 131,
+      ADMIN_REVOKE: 132,
+      GROUP_INVITE_LINK_GROWTH_LOCKED: 133,
+      COMMUNITY_LINK_PARENT_GROUP: 134,
+      COMMUNITY_LINK_SIBLING_GROUP: 135,
+      COMMUNITY_LINK_SUB_GROUP: 136,
+      COMMUNITY_UNLINK_PARENT_GROUP: 137,
+      COMMUNITY_UNLINK_SIBLING_GROUP: 138,
+      COMMUNITY_UNLINK_SUB_GROUP: 139,
+      GROUP_PARTICIPANT_ACCEPT: 140,
+      GROUP_PARTICIPANT_LINKED_GROUP_JOIN: 141,
+      COMMUNITY_CREATE: 142,
+      EPHEMERAL_KEEP_IN_CHAT: 143,
+      GROUP_MEMBERSHIP_JOIN_APPROVAL_REQUEST: 144,
+      GROUP_MEMBERSHIP_JOIN_APPROVAL_MODE: 145,
+      INTEGRITY_UNLINK_PARENT_GROUP: 146,
+      COMMUNITY_PARTICIPANT_PROMOTE: 147,
+      COMMUNITY_PARTICIPANT_DEMOTE: 148,
+      COMMUNITY_PARENT_GROUP_DELETED: 149,
+      COMMUNITY_LINK_PARENT_GROUP_MEMBERSHIP_APPROVAL: 150,
+      GROUP_PARTICIPANT_JOINED_GROUP_AND_PARENT_GROUP: 151,
+      MASKED_THREAD_CREATED: 152,
+      MASKED_THREAD_UNMASKED: 153,
+      BIZ_CHAT_ASSIGNMENT: 154,
+      CHAT_PSA: 155,
+      CHAT_POLL_CREATION_MESSAGE: 156,
+      CAG_MASKED_THREAD_CREATED: 157,
+      COMMUNITY_PARENT_GROUP_SUBJECT_CHANGED: 158,
+      CAG_INVITE_AUTO_ADD: 159,
+      BIZ_CHAT_ASSIGNMENT_UNASSIGN: 160,
+      CAG_INVITE_AUTO_JOINED: 161,
+      SCHEDULED_CALL_START_MESSAGE: 162,
+      COMMUNITY_INVITE_RICH: 163,
+      COMMUNITY_INVITE_AUTO_ADD_RICH: 164,
+      SUB_GROUP_INVITE_RICH: 165,
+      SUB_GROUP_PARTICIPANT_ADD_RICH: 166,
+      COMMUNITY_LINK_PARENT_GROUP_RICH: 167,
+      COMMUNITY_PARTICIPANT_ADD_RICH: 168,
+      SILENCED_UNKNOWN_CALLER_AUDIO: 169,
+      SILENCED_UNKNOWN_CALLER_VIDEO: 170,
+      GROUP_MEMBER_ADD_MODE: 171,
+      GROUP_MEMBERSHIP_JOIN_APPROVAL_REQUEST_NON_ADMIN_ADD: 172,
+      COMMUNITY_CHANGE_DESCRIPTION: 173,
+      SENDER_INVITE: 174,
+      RECEIVER_INVITE: 175,
+      COMMUNITY_ALLOW_MEMBER_ADDED_GROUPS: 176,
+      PINNED_MESSAGE_IN_CHAT: 177,
+      PAYMENT_INVITE_SETUP_INVITER: 178,
+      PAYMENT_INVITE_SETUP_INVITEE_RECEIVE_ONLY: 179,
+      PAYMENT_INVITE_SETUP_INVITEE_SEND_AND_RECEIVE: 180,
+      LINKED_GROUP_CALL_START: 181,
+      REPORT_TO_ADMIN_ENABLED_STATUS: 182,
+      EMPTY_SUBGROUP_CREATE: 183,
+      SCHEDULED_CALL_CANCEL: 184,
+      SUBGROUP_ADMIN_TRIGGERED_AUTO_ADD_RICH: 185,
+      GROUP_CHANGE_RECENT_HISTORY_SHARING: 186,
+      PAID_MESSAGE_SERVER_CAMPAIGN_ID: 187,
+      GENERAL_CHAT_CREATE: 188,
+      GENERAL_CHAT_ADD: 189,
+      GENERAL_CHAT_AUTO_ADD_DISABLED: 190,
+      SUGGESTED_SUBGROUP_ANNOUNCE: 191,
+      BIZ_BOT_1P_MESSAGING_ENABLED: 192,
+      CHANGE_USERNAME: 193,
+      BIZ_COEX_PRIVACY_INIT_SELF: 194,
+      BIZ_COEX_PRIVACY_TRANSITION_SELF: 195,
+      SUPPORT_AI_EDUCATION: 196,
+      BIZ_BOT_3P_MESSAGING_ENABLED: 197,
+      REMINDER_SETUP_MESSAGE: 198,
+      REMINDER_SENT_MESSAGE: 199,
+      REMINDER_CANCEL_MESSAGE: 200,
+      BIZ_COEX_PRIVACY_INIT: 201,
+      BIZ_COEX_PRIVACY_TRANSITION: 202,
+      GROUP_DEACTIVATED: 203,
+      COMMUNITY_DEACTIVATE_SIBLING_GROUP: 204,
+      EVENT_UPDATED: 205,
+      EVENT_CANCELED: 206,
+      COMMUNITY_OWNER_UPDATED: 207,
+      COMMUNITY_SUB_GROUP_VISIBILITY_HIDDEN: 208,
+      CAPI_GROUP_NE2EE_SYSTEM_MESSAGE: 209,
+      STATUS_MENTION: 210,
+      USER_CONTROLS_SYSTEM_MESSAGE: 211,
+      SUPPORT_SYSTEM_MESSAGE: 212,
+      CHANGE_LID: 213,
+      BIZ_CUSTOMER_3PD_DATA_SHARING_OPT_IN_MESSAGE: 214,
+      BIZ_CUSTOMER_3PD_DATA_SHARING_OPT_OUT_MESSAGE: 215,
+      CHANGE_LIMIT_SHARING: 216,
+      GROUP_MEMBER_LINK_MODE: 217,
+      BIZ_AUTOMATICALLY_LABELED_CHAT_SYSTEM_MESSAGE: 218
+    }
+  },
+  WebNotificationsInfo: [Function: WebNotificationsInfo] {
+    create: [Function: create],
+    encode: [Function: encode],
+    decode: [Function: decode],
+    getTypeUrl: [Function: getTypeUrl]
+  }
+}

@@ -1,0 +1,39 @@
+# Node.js dependencies
+# Direktori ini berisi semua modul pihak ketiga dan tidak boleh diunggah.
+node_modules/
+
+# Logs
+# File log bersifat sementara dan spesifik untuk setiap sesi running.
+logs
+*.log
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# System files
+# File metadata yang dibuat oleh sistem operasi.
+.DS_Store
+Thumbs.db
+
+# Environment variables
+# File ini berisi kredensial sensitif dan tidak boleh diunggah.
+.env
+.env.local
+
+# Sessions
+# Abaikan semua file di dalam direktori 'sessions',
+# KECUALI 'creds.json' yang merupakan inti dari sesi autentikasi.
+sessions/*
+!sessions/creds.json
+
+# Database
+# Izinkan file database utama, tetapi abaikan file lain
+# seperti backup atau file sementara.
+database/*
+!database/db.json
+!database/conversations.jsonl
